@@ -1,0 +1,5 @@
+{
+  "name": "JAMB CBT Simulator",
+  "description": "A high-fidelity JAMB UTME Computer Based Test simulator with subject selection, timer, and scoring.",
+  "requestFramePermissions": []
+}
